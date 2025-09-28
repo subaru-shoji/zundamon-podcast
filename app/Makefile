@@ -10,6 +10,7 @@ OUTPUT_DIR ?= app/output
 .PHONY: agent voicevox-server voicevox-check speak-text generate-audio
 
 agent:
+	cat AGENTS.template.md character/zundamon.md use_case/gather_news_and_generate_podcast_text.md > AGENTS.md
 	codex --search --dangerously-bypass-approvals-and-sandbox
 
 voicevox-server:
